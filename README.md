@@ -14,7 +14,7 @@ I build systems that give engineers full project context on day one.
 
 **Production Apps** -- 16+ deployed tools including:
 - **[Site Builder](https://github.com/spotcircuit/site-builder)** -- Google Maps listing to full React site in 60 seconds
-- **GetRankedLocal** -- Google Maps ranking analysis with 169-point grid searches, 6,511 leads
+- **[GetRankedLocal](https://www.getrankedlocal.co)** -- local Google Maps grid and competitor visibility analysis
 - **AIRecruiter** -- automated candidate sourcing and outreach pipeline
 - **Atlasly** -- location intelligence and lead generation
 
@@ -49,8 +49,9 @@ I build systems that give engineers full project context on day one.
 
 ### Current Focus
 
-- Agentic AI consulting -- $150-250/hr
-- Claude Code implementations -- custom skills, commands, MCP servers ($5K-25K)
+- Lead Leak Diagnostic -- 90-day inquiry-to-booking audit and prioritized fix plan
+- Fractional AI Lead -- ongoing technical ownership for teams adopting AI workflows
+- Custom AI workflows, integrations, and MCP servers
 - Document processing pipelines -- multi-format ingest into structured, searchable knowledge
 - Building in public
 
@@ -58,5 +59,5 @@ I build systems that give engineers full project context on day one.
 
 ### Contact
 
-- **Portfolio:** [portfolio.spotcircuit.com](https://portfolio.spotcircuit.com)
-- **Website:** [spotcircuit.com](https://spotcircuit.com)
+- **Website:** [www.spotcircuit.com](https://www.spotcircuit.com)
+- **GetRankedLocal:** [www.getrankedlocal.co](https://www.getrankedlocal.co)
